@@ -1,31 +1,37 @@
-# Arnav Batra
+# Arnav Batra Portfolio
 
-I build academic and applied projects across machine learning, LLM workflows, and database-backed software systems. This GitHub is where I document course projects, research-oriented experiments, and practical prototypes with an emphasis on clear problem statements, reproducible work, and thoughtful engineering.
+Personal portfolio website for Arnav Batra, focused on software engineering, applied AI, and research-driven machine learning work.
 
-## Featured Projects
+## Files
 
-- [Machine Learning Cryptanalysis of Reduced-Round Speck32/64](https://github.com/arnav22098/ac_project)  
-  Neural distinguishers for reduced-round cryptanalysis using MLP, CNN, and Siamese architectures.
+- `index.html`: portfolio layout and content
+- `styles.css`: responsive styling, theme, and animations
+- `script.js`: navigation and reveal interactions
+- `assets/Arnav_Batra_Resume.pdf`: bundled resume for download
 
-- [Legal Reasoning Dataset Pipeline with LLMs](https://github.com/arnav22098/LLM_Project)  
-  A notebook-driven project for structured extraction, summarization, augmentation, and validation of legal case narratives with large language models.
+## Run Locally
 
-- [Online Shopping System](https://github.com/arnav22098/DBMS)  
-  A Python and SQLite course project modeling an end-to-end e-commerce workflow with carts, orders, payments, and inventory logic.
+Open [`index.html`](./index.html) directly in a browser, or serve the folder with a lightweight static server.
 
-## Areas of Interest
+Example with Python:
 
-- machine learning and applied AI
-- LLM-based data pipelines
-- research engineering and experimentation
-- database systems and backend logic
+```powershell
+python -m http.server 8000
+```
 
-## What You’ll Find Here
+Then visit `http://localhost:8000`.
 
-- well-scoped academic projects with project reports and artifacts
-- reproducible experiment code where available
-- repositories cleaned up to be easier to review, run, and evaluate
+## Sections Included
 
-## Connect
+- hero and intro
+- about
+- featured metrics
+- experience
+- selected projects
+- skills
+- publication and achievements
+- contact
 
-- GitHub: [@arnav22098](https://github.com/arnav22098)
+## Deployment
+
+This site is static and can be deployed easily on GitHub Pages, Netlify, or Vercel.
